@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f47a1f">
+    <meta name="description" content="Browse handcrafted Laddu Gopal poshak, mukut and shringar from Radhe Collection.">
+    <title>Shop All Creations | Radhe Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top" data-page="shop">
+    <div class="mantra-bar">|| Shri Krishna Govind Hare Murari &nbsp;·&nbsp; He Nath Narayan Vasudeva ||</div>
+    <header class="site-header"><div class="header-main">
+        <a class="brand" href="index.html" aria-label="Radhe Collection home"><span class="brand-mark" aria-hidden="true">ॐ</span><span class="brand-name">RADHE <span>COLLECTION</span></span></a>
+        <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="is-current" href="shop.html#collections">Collections</a><a href="story.html">Our story</a><a href="contact.html">Contact</a></nav>
+        <div class="header-actions"><form class="search-box" action="shop.html" method="get" role="search"><button class="search-submit" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><input id="product-search" name="q" type="search" placeholder="Search our store" autocomplete="off"></form><button class="cart-trigger" type="button" aria-label="Open shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Bag</span><span class="cart-count" aria-live="polite">0</span></button></div>
+    </div></header>
+    <main>
+        <section class="shop-page-intro">
+            <p class="eyebrow">MADE WITH LOVE & SEVA</p>
+            <h1 data-shop-title>All our <em>creations</em></h1>
+            <p>Find a special little offering for your Thakur Ji. Every piece is lovingly finished by hand.</p>
+            <span>HOME &nbsp; / &nbsp; SHOP</span>
+        </section>
+        <section class="shop-section page-width shop-catalog" id="shop">
+            <div class="catalog-heading"><h2>Explore the collection</h2><p>Dresses in sizes 2–8 · Winter sizes 3–8 · Mukut set sizes 3–6</p></div>
+            <div class="collection-tabs" id="collections" role="group" aria-label="Filter products">
+                <a class="filter-chip" href="shop.html" data-filter="all">All creations</a>
+                <a class="filter-chip" href="shop.html?category=poshak" data-filter="poshak">Poshak</a>
+                <a class="filter-chip" href="shop.html?category=shringar" data-filter="shringar">Shringar</a>
+                <a class="filter-chip" href="shop.html?category=winter" data-filter="winter">Winter Collection</a>
+            </div>
+            <p class="search-status" aria-live="polite"></p>
+            <div class="product-grid" id="product-grid"></div>
+            <div class="empty-search" hidden><span>✿</span><p>No creations found. Try another search or collection.</p></div>
+        </section>
+        <section class="wholesale-strip" id="wholesale"><div><p class="eyebrow">FOR TEMPLE & GIFTING ORDERS</p><h2>Wholesale rates available</h2><p>Share your requirements with us on WhatsApp and we’ll be happy to help.</p></div><a class="button button-dark" href="https://wa.me/917597045154?text=Namaste%20Radhe%20Collection!%20I%27m%20interested%20in%20temple%20or%20gifting%20orders%20and%20would%20like%20to%20know%20about%20wholesale%20rates." target="_blank" rel="noopener noreferrer">Ask about wholesale <span aria-hidden="true">↗</span></a></section>
+    </main>
+    <footer class="site-footer"><div class="footer-main page-width"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ॐ</span><span class="brand-name">RADHE <span>COLLECTION</span></span></a><p>Little offerings, made with a lot of love.<br>Where devotion meets design.</p><a class="footer-whatsapp" href="https://wa.me/917597045154" target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a></div><div class="footer-links"><h3>Explore</h3><a href="shop.html">Shop all</a><a href="shop.html?category=poshak">Poshak</a><a href="shop.html?category=shringar">Shringar</a></div><div class="footer-links"><h3>Radhe Collection</h3><a href="story.html">Our story</a><a href="contact.html">Contact</a><a href="contact.html#wholesale">Temple & gifting orders</a></div><div class="footer-mantra"><span>ॐ</span><p>|| Shri Krishna Govind Hare Murari<br>He Nath Narayan Vasudeva ||</p></div></div><div class="footer-bottom page-width"><span>© 2026 Radhe Collection. Made with devotion.</span><a href="#top">Back to top ↑</a></div></footer>
+    <div class="drawer-backdrop" hidden></div><aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE OFFERINGS</p><h2>Your bag <span class="drawer-count">(0)</span></h2></div><button class="drawer-close icon-button" type="button" aria-label="Close shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="cart-items"></div><div class="cart-empty"><span>♡</span><p>Your bag is waiting for a little love.</p><button class="button button-dark continue-shopping" type="button">Explore creations</button></div><div class="cart-footer" hidden><div class="cart-total"><span>Subtotal</span><strong>₹0</strong></div><p>Shipping and any customisation will be confirmed on WhatsApp.</p><button class="button whatsapp-checkout" type="button">Order on WhatsApp <span aria-hidden="true">↗</span></button></div></aside>
+</body>
+</html>
